@@ -11,7 +11,7 @@
 ![Made with Go and LOVE](https://img.shields.io/badge/Made%20with%20Go%20and-LOVE-blue?logo=go)
 [![Go Report Card](https://goreportcard.com/badge/github.com/emield/streakinator)](https://goreportcard.com/report/github.com/emield/streakinator)
 
-Streakinator is a GitHub automation tool that updates a `.txt` file in your repository with the current date and time every 24 hours. It automates commits and pushes to keep your Boot.Dev study streak alive.
+Streakinator is a GitHub automation tool that updates a `.txt` file in your repository with the current date and time every 12 hours. It automates commits and pushes to keep your Boot.Dev study streak alive.
 
 > **⚠ Important Note:**  
 > If you're new to programming and trying to build the habit of coding regularly, you should **NOT** use this tool!  
@@ -26,7 +26,7 @@ Streakinator is a GitHub automation tool that updates a `.txt` file in your repo
 - Clones the repository to a local directory.  
 - Updates `data/date.txt` with the current date and time.  
 - Commits and pushes the changes back to the repository.  
-- Runs every 24 hours via GitHub Actions.  
+- Runs every 12 hours via GitHub Actions.  
 
 ---
 

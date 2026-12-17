@@ -2,7 +2,7 @@ name: Update File
 
 on:
   schedule:
-    - cron: "0 0 * * *" # This runs the action at midnight UTC every day
+    - cron: "0 */12 * * *" # This runs the action every 12 hours, at midnight and noon UTC
   workflow_dispatch:
 
 jobs:
